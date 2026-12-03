@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1083,
+  "structure": "umbrella",
+  "slug": "searchengineoptimisationbrisbane-com-154",
+  "project": "seo-services-brisbane-pros-and-cons-928cd0ec61f77526be0f9b493c8",
+  "parent_t1_ref": "searchengineoptimisationbrisbane.com-009",
+  "node_role": "buffer",
+  "money_target": "searchengineoptimisationbrisbane.com.au",
+  "primary_kw": "seo services brisbane pros and cons",
+  "intended_url": "https://sitesau.github.io/searchengineoptimisationbrisbane-com-154/",
+  "tier": "T2",
+  "writeback_nonce": "7b06a2cb97cbb154",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/seo-services-brisbane/",
+      "anchor": "https://cloudsites-hub.pages.dev/sites-01/seo-services-brisbane/",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
